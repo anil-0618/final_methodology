@@ -1,0 +1,234 @@
+[
+  {
+    "timestamp": "2026-05-23T15:23:25.117649",
+    "case_id": "case_01_image",
+    "image_path": "case_01_image.jpg",
+    "ct_signals": {
+      "severity": 0.4201,
+      "texture": 0.1568,
+      "high_density_ratio": 0.1168
+    },
+    "progression_t": 0.8366,
+    "stage_assigned": "Advanced Disease",
+    "mapping_rationale": {
+      "severity_weight": "60% \u2014 primary disease intensity indicator",
+      "texture_weight": "20% \u2014 structural irregularity of lung tissue",
+      "hdr_weight": "20% \u2014 proportion of high-density lesion regions",
+      "normalisation": "Severity normalised over [0.15, 0.5] from observed case range"
+    },
+    "visual_effects_applied": {
+      "colour_shift": "Healthy pink \u2192 deep fibrotic red",
+      "lesion_spread": "Radius multiplier: 2.465x base radius",
+      "deformation_strength": "83.7% of max deformation applied",
+      "effects_active": [
+        "volume loss",
+        "surface indentation",
+        "surface roughness",
+        "basal collapse"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-05-23T17:24:03.091393",
+    "case_id": "case_02_image",
+    "image_path": "case_02_image.png",
+    "ct_signals": {
+      "severity": 0.3537,
+      "texture": 0.1556,
+      "high_density_ratio": 0.0766
+    },
+    "progression_t": 0.7194,
+    "stage_assigned": "Moderate Disease",
+    "mapping_rationale": {
+      "severity_weight": "60% \u2014 primary disease intensity indicator",
+      "texture_weight": "20% \u2014 structural irregularity of lung tissue",
+      "hdr_weight": "20% \u2014 proportion of high-density lesion regions",
+      "normalisation": "Severity normalised over [0.15, 0.5] from observed case range"
+    },
+    "visual_effects_applied": {
+      "colour_shift": "Healthy pink \u2192 moderate red",
+      "lesion_spread": "Radius multiplier: 2.225x base radius",
+      "deformation_strength": "71.9% of max deformation applied",
+      "effects_active": [
+        "volume loss",
+        "surface indentation",
+        "surface roughness",
+        "basal collapse"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-05-23T17:25:54.345292",
+    "case_id": "case_03_image",
+    "image_path": "case_03_image.jpg",
+    "ct_signals": {
+      "severity": 0.3255,
+      "texture": 0.0985,
+      "high_density_ratio": 0.0218
+    },
+    "progression_t": 0.3953,
+    "stage_assigned": "Early Disease",
+    "mapping_rationale": {
+      "severity_weight": "60% \u2014 primary disease intensity indicator",
+      "texture_weight": "20% \u2014 structural irregularity of lung tissue",
+      "hdr_weight": "20% \u2014 proportion of high-density lesion regions",
+      "normalisation": "Severity normalised over [0.15, 0.5] from observed case range"
+    },
+    "visual_effects_applied": {
+      "colour_shift": "Healthy pink \u2192 early red",
+      "lesion_spread": "Radius multiplier: 1.56x base radius",
+      "deformation_strength": "39.5% of max deformation applied",
+      "effects_active": [
+        "volume loss",
+        "surface indentation",
+        "surface roughness",
+        "basal collapse"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-05-23T17:27:06.642622",
+    "case_id": "case_04_image",
+    "image_path": "case_04_image.jpg",
+    "ct_signals": {
+      "severity": 0.4603,
+      "texture": 0.0932,
+      "high_density_ratio": 0.0774
+    },
+    "progression_t": 0.7783,
+    "stage_assigned": "Advanced Disease",
+    "mapping_rationale": {
+      "severity_weight": "60% \u2014 primary disease intensity indicator",
+      "texture_weight": "20% \u2014 structural irregularity of lung tissue",
+      "hdr_weight": "20% \u2014 proportion of high-density lesion regions",
+      "normalisation": "Severity normalised over [0.15, 0.5] from observed case range"
+    },
+    "visual_effects_applied": {
+      "colour_shift": "Healthy pink \u2192 deep fibrotic red",
+      "lesion_spread": "Radius multiplier: 2.346x base radius",
+      "deformation_strength": "77.8% of max deformation applied",
+      "effects_active": [
+        "volume loss",
+        "surface indentation",
+        "surface roughness",
+        "basal collapse"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-05-26T17:50:15.187452",
+    "case_id": "case_01_image",
+    "image_path": "case_01_image.jpg",
+    "ct_signals": {
+      "severity": 0.4201,
+      "texture": 0.1568,
+      "high_density_ratio": 0.1168
+    },
+    "progression_t": 0.8366,
+    "stage_assigned": "Advanced Disease",
+    "mapping_rationale": {
+      "severity_weight": "60% \u2014 primary disease intensity indicator",
+      "texture_weight": "20% \u2014 structural irregularity of lung tissue",
+      "hdr_weight": "20% \u2014 proportion of high-density lesion regions",
+      "normalisation": "Severity normalised over [0.15, 0.5] from observed case range"
+    },
+    "visual_effects_applied": {
+      "colour_shift": "Healthy pink \u2192 deep fibrotic red",
+      "lesion_spread": "Radius multiplier: 2.465x base radius",
+      "deformation_strength": "83.7% of max deformation applied",
+      "effects_active": [
+        "volume loss",
+        "surface indentation",
+        "surface roughness",
+        "basal collapse"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-05-26T18:09:49.578877",
+    "case_id": "case_01_image",
+    "image_path": "case_01_image.jpg",
+    "ct_signals": {
+      "severity": 0.4201,
+      "texture": 0.1568,
+      "high_density_ratio": 0.1168
+    },
+    "progression_t": 0.8366,
+    "stage_assigned": "Advanced Disease",
+    "mapping_rationale": {
+      "severity_weight": "60% \u2014 primary disease intensity indicator",
+      "texture_weight": "20% \u2014 structural irregularity of lung tissue",
+      "hdr_weight": "20% \u2014 proportion of high-density lesion regions",
+      "normalisation": "Severity normalised over [0.15, 0.5] from observed case range"
+    },
+    "visual_effects_applied": {
+      "colour_shift": "Healthy pink \u2192 deep fibrotic red",
+      "lesion_spread": "Radius multiplier: 2.465x base radius",
+      "deformation_strength": "83.7% of max deformation applied",
+      "effects_active": [
+        "volume loss",
+        "surface indentation",
+        "surface roughness",
+        "basal collapse"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-05-28T17:16:11.947271",
+    "case_id": "case_01_image",
+    "image_path": "case_01_image.jpg",
+    "ct_signals": {
+      "severity": 0.4201,
+      "texture": 0.1568,
+      "high_density_ratio": 0.1168
+    },
+    "progression_t": 0.8366,
+    "stage_assigned": "Advanced Disease",
+    "mapping_rationale": {
+      "severity_weight": "60% \u2014 primary disease intensity indicator",
+      "texture_weight": "20% \u2014 structural irregularity of lung tissue",
+      "hdr_weight": "20% \u2014 proportion of high-density lesion regions",
+      "normalisation": "Severity normalised over [0.15, 0.5] from observed case range"
+    },
+    "visual_effects_applied": {
+      "colour_shift": "Healthy pink \u2192 deep fibrotic red",
+      "lesion_spread": "Radius multiplier: 2.465x base radius",
+      "deformation_strength": "83.7% of max deformation applied",
+      "effects_active": [
+        "volume loss",
+        "surface indentation",
+        "surface roughness",
+        "basal collapse"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-05-28T17:17:44.091869",
+    "case_id": "case_01_image",
+    "image_path": "case_01_image.jpg",
+    "ct_signals": {
+      "severity": 0.4201,
+      "texture": 0.1568,
+      "high_density_ratio": 0.1168
+    },
+    "progression_t": 0.8366,
+    "stage_assigned": "Advanced Disease",
+    "mapping_rationale": {
+      "severity_weight": "60% \u2014 primary disease intensity indicator",
+      "texture_weight": "20% \u2014 structural irregularity of lung tissue",
+      "hdr_weight": "20% \u2014 proportion of high-density lesion regions",
+      "normalisation": "Severity normalised over [0.15, 0.5] from observed case range"
+    },
+    "visual_effects_applied": {
+      "colour_shift": "Healthy pink \u2192 deep fibrotic red",
+      "lesion_spread": "Radius multiplier: 2.465x base radius",
+      "deformation_strength": "83.7% of max deformation applied",
+      "effects_active": [
+        "volume loss",
+        "surface indentation",
+        "surface roughness",
+        "basal collapse"
+      ]
+    }
+  }
+]
